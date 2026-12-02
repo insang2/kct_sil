@@ -35,6 +35,7 @@ export async function middleware(request: NextRequest) {
     pathname.startsWith('/_next') ||
     pathname.startsWith('/assets') ||
     pathname.startsWith('/api') ||
+    pathname.startsWith('/auth/callback') ||
     pathname.startsWith('/admin')
   ) {
     return NextResponse.next();
