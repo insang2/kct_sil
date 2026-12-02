@@ -1,4 +1,4 @@
-import { p, h, ul, note, sec, IMG } from '@/lib/tech-manual/types'
+import { p, ul, note, sec, IMG } from '@/lib/tech-manual/types'
 import type { Cell } from '@/lib/tech-manual/types'
 import type { IPage } from '@/lib/industrial/pages'
 import { PSA2_SPECS, PSA2_MATRIX } from './psa2-data'

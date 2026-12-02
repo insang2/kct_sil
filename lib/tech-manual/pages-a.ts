@@ -1,4 +1,4 @@
-import { TechPage, p, h, ul, fig, figs, note, sec, IMG } from './types'
+import { TechPage, p, ul, fig, figs, note, sec, IMG } from './types'
 
 const DISCLAIMER_EN = 'These are typical properties, not to be construed as specifications.'
 const DISCLAIMER_KO = '표에 기재된 값은 대표 물성이며 규격(시방) 값으로 해석해서는 안 됩니다.'

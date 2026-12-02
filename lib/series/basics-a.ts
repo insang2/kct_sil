@@ -1,4 +1,4 @@
-import { p, h, ul, fig, figs, note, sec, IMG } from '@/lib/tech-manual/types'
+import { p, h, ul, fig, figs, sec, IMG } from '@/lib/tech-manual/types'
 import type { IPage } from '@/lib/industrial/pages'
 
 // 다우코닝 실리콘 일반 교육자료 「제 2 장 실리콘 일반」 (한국어 원문 + 영어 번역) — 1~5번 페이지

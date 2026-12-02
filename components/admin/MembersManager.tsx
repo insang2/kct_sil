@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useId, useMemo, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import type { Member, MemberStatus } from '@/lib/tds-admin'
 import { bySlug } from '@/lib/products-catalog'
+import { formatDate, formatDateTime } from '@/lib/admin-format'
 import {
   fetchMembersAction,
   updateMemberStatusAction,
@@ -37,23 +38,6 @@ const TIER_OPTIONS: { value: string; label: string; badgeClass: string }[] = [
 
 function tierInfo(tier: string) {
   return TIER_OPTIONS.find(t => t.value === tier) ?? { value: tier, label: tier, badgeClass: 'bg-secondary' }
-}
-
-function formatDate(iso: string | null | undefined) {
-  if (!iso) return '-'
-  const d = new Date(iso)
-  if (Number.isNaN(d.getTime())) return '-'
-  return d.toLocaleDateString('ko-KR', { year: 'numeric', month: '2-digit', day: '2-digit' })
-}
-
-function formatDateTime(iso: string | null | undefined) {
-  if (!iso) return '-'
-  const d = new Date(iso)
-  if (Number.isNaN(d.getTime())) return '-'
-  return d.toLocaleString('ko-KR', {
-    year: 'numeric', month: '2-digit', day: '2-digit',
-    hour: '2-digit', minute: '2-digit',
-  })
 }
 
 interface ConfirmActionState {

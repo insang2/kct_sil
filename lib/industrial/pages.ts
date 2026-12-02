@@ -22,7 +22,6 @@ const FN1 = note('1 Most paints will not adhere to sealant; not for underwater s
   '1 대부분의 페인트는 실란트에 접착되지 않습니다. 수중 구조용 또는 접착 용도에는 적합하지 않으며 경화에 대기 중 수분이 필요합니다. 일부 플라스틱에 응력 균열을 일으킬 수 있으므로 사용 전에 시험하십시오.')
 const FN2 = note('2 Estimated service temperatures based on product formulation and laboratory testing. Actual service temperature range is dependent on other factors, including the specific application environment.',
   '2 사용 온도는 제품 배합과 실험실 시험을 기준으로 한 추정치입니다. 실제 사용 온도 범위는 구체적인 적용 환경을 비롯한 다른 요인에 따라 달라집니다.')
-const FN_ADH = note('* Consult your local Dow office/representative for further advice on adhesion properties.', '* 접착 특성에 관한 자세한 조언은 현지 Dow 사무소/담당자에게 문의하십시오.')
 
 const ACET = inGroup('acetoxy')
 const HT = inGroup('hightemp')

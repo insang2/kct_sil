@@ -1,5 +1,5 @@
-import { p, h, ul, fig, figs, note, sec, IMG } from '@/lib/tech-manual/types'
-import type { Block, Cell } from '@/lib/tech-manual/types'
+import { p, h, ul, fig, note, sec, IMG } from '@/lib/tech-manual/types'
+import type { Cell } from '@/lib/tech-manual/types'
 import type { IPage } from '@/lib/industrial/pages'
 import { PSA2_SPECS, PSA2_SPECS_PA, PSA2_MATRIX, PSA2_AUX, PSA2_RELEASE } from './psa2-data'
 
@@ -8,7 +8,6 @@ export const PSA2_PDF = '/docs/dow-silicone-psas-high-performance-selection-guid
 export const PSA2_FORM = 'Form No. 30-1315-01-0524 S2D, © 2024 The Dow Chemical Company'
 const DOC = '2024 · Form 30-1315-01'
 
-const same = (s: string): Cell => s
 const bi = (en: string, ko: string): Cell => [en, ko]
 const dash = (s: string) => (s === '' ? '–' : s)
 

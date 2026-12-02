@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { PAGES, MANUAL_PDF, MANUAL_TITLE } from '@/lib/tech-manual'
+import { PAGES } from '@/lib/tech-manual'
 import { techCss } from '@/components/tech/TechBlocks'
 import Tx from '@/components/tech/Tx'
 import { IPAGES } from '@/lib/industrial/pages'

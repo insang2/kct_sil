@@ -50,7 +50,6 @@ const S = StyleSheet.create({
   footer: { position: 'absolute', bottom: 20, left: 40, right: 40, textAlign: 'center', color: '#aaa', fontSize: 7, borderTopWidth: 1, borderTopColor: '#dee2e6', paddingTop: 6 },
 })
 
-function fmt(n: number) { return n.toLocaleString('ko-KR') + '원' }
 
 function QuoteDocument({ data }: { data: QuoteData }) {
   return (

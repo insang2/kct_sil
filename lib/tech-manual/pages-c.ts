@@ -1,4 +1,4 @@
-import { TechPage, p, h, ul, fig, figs, note, sec, IMG } from './types'
+import { TechPage, p, h, ul, fig, figs, sec, IMG } from './types'
 
 export const PAGES_C: TechPage[] = [
   // ─────────────────────────── 14. Application guidelines

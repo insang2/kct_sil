@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useId, useMemo } from 'react'
 import { useRouter } from 'next/navigation'
 import type { TdsRequest, TdsRequestStatus } from '@/lib/tds-admin'
 import { bySlug } from '@/lib/products-catalog'
+import { formatDateTime } from '@/lib/admin-format'
 import {
   fetchTdsRequestsAction,
   approveTdsRequestAction,
@@ -20,16 +21,6 @@ const STATUS_META: Record<TdsRequestStatus, { label: string; bg: string; text: s
   pending:  { label: '대기',     bg: '#FEF3C7', text: '#92400E', border: '#FCD34D', icon: 'bi-hourglass-split' },
   sent:     { label: '발송완료', bg: '#D1FAE5', text: '#065F46', border: '#6EE7B7', icon: 'bi-send-check-fill' },
   rejected: { label: '반려',     bg: '#FEE2E2', text: '#991B1B', border: '#FCA5A5', icon: 'bi-x-circle-fill' },
-}
-
-function formatDateTime(iso: string | null | undefined) {
-  if (!iso) return '-'
-  const d = new Date(iso)
-  if (Number.isNaN(d.getTime())) return '-'
-  return d.toLocaleString('ko-KR', {
-    year: 'numeric', month: '2-digit', day: '2-digit',
-    hour: '2-digit', minute: '2-digit',
-  })
 }
 
 function isExpired(iso: string | null | undefined): boolean {
