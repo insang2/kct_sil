@@ -11,10 +11,9 @@ interface AdminUser {
 interface Props {
   users: AdminUser[]
   currentUsername: string
-  token: string
 }
 
-export default function AdminUsersManager({ users: initialUsers, currentUsername, token }: Props) {
+export default function AdminUsersManager({ users: initialUsers, currentUsername }: Props) {
   const [users, setUsers] = useState(initialUsers)
   const [loading, setLoading] = useState<string | null>(null)
   const [error, setError] = useState('')
@@ -33,7 +32,7 @@ export default function AdminUsersManager({ users: initialUsers, currentUsername
     const res = await fetch('/api/admin-users', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ fn, token, ...args }),
+      body: JSON.stringify({ fn, ...args }),
     })
     return res.json()
   }

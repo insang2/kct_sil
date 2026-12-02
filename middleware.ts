@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 import { locales, defaultLocale } from "@/lib/i18n";
+import { guard } from "@/lib/guard";
 
 export const runtime = "experimental-edge";
 
@@ -15,6 +16,12 @@ export async function middleware(request: NextRequest) {
     if (host.startsWith('www.') || proto === 'http') {
       return NextResponse.redirect(`https://kconstrade.com${pathname}${request.nextUrl.search}`, 301);
     }
+  }
+
+  // 봇·과다 요청 차단 (정적 에셋·내부 경로 제외)
+  if (!pathname.startsWith('/_next') && !pathname.startsWith('/assets') && !/\.(?!html$|xml$|txt$)[a-z0-9]+$/i.test(pathname)) {
+    const blocked = await guard(request, pathname);
+    if (blocked) return blocked;
   }
 
   // 정적 에셋에 없는 *.html 은 404 (Next로 넘어가 500 나는 것 방지)

@@ -21,7 +21,6 @@ export default async function AdminUsersPage() {
       <AdminUsersManager
         users={users}
         currentUsername={currentUsername}
-        token={token}
       />
     </div>
   )

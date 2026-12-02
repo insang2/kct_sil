@@ -1,9 +1,16 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { cookies } from 'next/headers'
 import { createClient } from '@/lib/supabase/server'
+import { ADMIN_COOKIE, verifySession } from '@/lib/admin-auth'
 
 export async function GET(req: NextRequest) {
-  const q = req.nextUrl.searchParams.get('q') ?? ''
-  if (!q.trim() || q.length < 2) return NextResponse.json({ products: [], contacts: [], docs: [], deals: [] })
+  // 관리자 전용 검색: 세션 없으면 거부
+  const token = (await cookies()).get(ADMIN_COOKIE)?.value
+  if (!token || !(await verifySession(token))) return NextResponse.json({ error: 'unauthorized' }, { status: 401 })
+
+  // PostgREST or() 필터 구문 주입 방지: 구분자·와일드카드 문자 제거
+  const q = (req.nextUrl.searchParams.get('q') ?? '').replace(/[,()%*\\:"']/g, ' ').trim().slice(0, 60)
+  if (q.length < 2) return NextResponse.json({ products: [], contacts: [], docs: [], deals: [] })
 
   const supabase = await createClient()
   const like = `%${q}%`

@@ -5,7 +5,9 @@ import { cookies } from 'next/headers'
 export async function GET(request: NextRequest) {
   const { searchParams, origin } = new URL(request.url)
   const code = searchParams.get('code')
-  const next = searchParams.get('next') ?? '/ko'
+  const rawNext = searchParams.get('next') ?? '/ko'
+  // 오픈 리다이렉트 방지: 단일 '/' 로 시작하는 내부 경로만 허용 ('//', '/\\', '@' 우회 차단)
+  const next = /^\/(?![/\\])[^\s@]*$/.test(rawNext) ? rawNext : '/ko'
 
   if (code) {
     const cookieStore = await cookies()

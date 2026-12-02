@@ -46,3 +46,7 @@ next-env.d.ts
 .open-next
 .env.local
 .dev.vars
+
+# local wrangler/miniflare state & dev build output
+/.wrangler/
+/kct-frontend/
