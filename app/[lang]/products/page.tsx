@@ -6,8 +6,6 @@ import Link from 'next/link';
 import Tx from '@/components/tech/Tx';
 import TdsAccess from '@/components/tds/TdsAccess';
 import { CAT_INTRO } from '@/lib/products-roles';
-import { techCss } from '@/components/tech/TechBlocks';
-import { aliasesOf } from '@/lib/product-seo';
 
 const PUBLIC_LEED_SLUGS = new Set(['dowsil-1200-os']);
 
@@ -171,7 +169,6 @@ export default async function ProductsPage({
           {cats.map((c, i) => (
             <a key={c.key} href={`#cat-${c.key}`}><span>{String(i + 1).padStart(2, '0')}</span>{c.label}<span>{products.filter((p) => p.category === c.key).length}</span></a>
           ))}
-          <a href="#tds-colors"><span>TDS</span>{isEn ? 'TDS · colors' : 'TDS · 색상'}</a>
         </div>
       </nav>
 
@@ -251,46 +248,6 @@ export default async function ProductsPage({
             </section>
           );
         })}
-
-        <section id="tds-colors" className="tx-cat" aria-labelledby="h-tds">
-          <div className="tx-cat-no">TDS · {isEn ? 'Colors · Packaging' : '색상 · 포장'}</div>
-          <h2 id="h-tds" className="tx-sec-h">{isEn ? 'TDS, colors and packaging at a glance' : 'TDS · 색상 · 포장 한눈에 보기'}</h2>
-          <p className="tx-sec-sub">{isEn ? 'Access the technical data sheet (TDS) of every product (instant download for approved members or email request) and check colors and packaging as stated in the TDS.' : '모든 제품의 기술 데이터시트(TDS)를 확인·요청(승인 회원은 바로 다운로드)하고, TDS에 표기된 색상과 포장을 확인하세요. 최신 색상표(color chart)와 재고는 문의해 주세요.'}</p>
-          <style dangerouslySetInnerHTML={{ __html: techCss }} />
-          <div className="tech-table-wrap" tabIndex={0} role="region" aria-label={isEn ? 'TDS, colors and packaging table (scrollable)' : 'TDS·색상·포장 표 (가로 스크롤 가능)'}>
-            <table className="table table-sm tech-table mb-0">
-              <caption className="visually-hidden">{isEn ? 'DOWSIL product TDS, colors and packaging' : 'DOWSIL 제품별 TDS·색상·포장'}</caption>
-              <thead><tr><th scope="col">{isEn ? 'Product' : '제품'}</th><th scope="col">{isEn ? 'Also known as' : '다른 이름·표기'}</th><th scope="col">{isEn ? 'Colors' : '색상'}</th><th scope="col">{isEn ? 'Packaging' : '포장'}</th><th scope="col">TDS</th></tr></thead>
-              <tbody>
-                {products.map((pr) => {
-                  const sp = pr.specs as Record<string, string>;
-                  return (
-                    <tr key={pr.slug}>
-                      <td><Link href={`/${lang}/products/${pr.slug}`}>{pr.name}</Link></td>
-                      <td>{(isEn ? aliasesOf(pr.slug).filter((a) => !/[가-힣]/.test(a)) : aliasesOf(pr.slug)).slice(0, 3).join(' · ')}</td>
-                      <td>{(isEn ? sp['Colors'] : sp['색상']) || '–'}</td>
-                      <td>{(isEn ? sp['Packaging'] : sp['포장']) || '–'}</td>
-                      <td>
-                        {PUBLIC_LEED_SLUGS.has(pr.slug) ? (
-                          <a href={`/tds/${pr.slug}.pdf`} target="_blank" rel="noopener noreferrer">
-                            {isEn ? 'LEED letter' : (pr.docLabel ?? 'LEED 확인서')} (PDF)
-                          </a>
-                        ) : (
-                          <TdsAccess
-                            slug={pr.slug}
-                            productName={pr.name}
-                            lang={lang}
-                            variant="link"
-                          />
-                        )}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </section>
 
         <div className="tx-notes">
           <div><h3>{isEn ? 'About the values' : '자료 수치 안내'}</h3><p>{isEn ? 'Product data is summarized from Dow TDS; values are typical properties, not specifications. Always refer to the original TDS PDF.' : '제품 정보는 Dow TDS를 요약한 것이며 수치는 대표 특성이지 규격값이 아닙니다. 기준은 원문 TDS입니다.'}</p></div>
