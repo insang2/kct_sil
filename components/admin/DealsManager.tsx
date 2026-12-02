@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useMemo } from 'react'
-import { createClient } from '@/lib/supabase/client'
+import { createAdminDb as createClient } from '@/lib/supabase/admin-client'
 
 const STAGES = [
   { key: 'lead',           label: '리드',     icon: 'bi-lightbulb',          color: '#6c757d', bg: '#f3f4f6' },

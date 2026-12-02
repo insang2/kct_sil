@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { createClient } from '@/lib/supabase/client'
+import { createAdminDb as createClient } from '@/lib/supabase/admin-client'
 
 const TIERS = ['standard', 'silver', 'gold', 'platinum'] as const
 const TIER_LABELS: Record<string, string> = { standard: '일반', silver: '실버', gold: '골드', platinum: '플래티넘' }

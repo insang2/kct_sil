@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useRef } from 'react'
-import { createClient } from '@/lib/supabase/client'
+import { createAdminDb as createClient } from '@/lib/supabase/admin-client'
 import { downloadCSV } from '@/lib/csv-export'
 import type { Product } from '@/lib/pricing'
 

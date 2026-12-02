@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation'
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import CustomerFormPage from '@/components/admin/CustomerFormPage'
 
 export default async function EditCustomerPage({ params }: { params: Promise<{ id: string }> }) {

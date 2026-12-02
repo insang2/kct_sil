@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { createClient } from '@/lib/supabase/client'
+import { createAdminDb as createClient } from '@/lib/supabase/admin-client'
 import { genDocNumber } from '@/lib/admin-document-types'
 import type { QuotationContent } from '@/lib/admin-document-types'
 

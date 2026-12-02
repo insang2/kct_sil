@@ -1,4 +1,4 @@
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import QuotesManager from '@/components/admin/QuotesManager'
 
 export default async function AdminQuotesPage() {

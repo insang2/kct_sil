@@ -1,4 +1,4 @@
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import type { Product } from '@/lib/pricing'
 import ProductsManager from '@/components/admin/ProductsManager'
 

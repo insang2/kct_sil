@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useMemo } from 'react'
-import { createClient } from '@/lib/supabase/client'
+import { createAdminDb as createClient } from '@/lib/supabase/admin-client'
 
 // ─── Types ──────────────────────────────────────────────────────────────────
 

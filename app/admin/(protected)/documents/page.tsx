@@ -1,4 +1,4 @@
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import DocumentsManager from '@/components/admin/DocumentsManager'
 import type { AdminDocument, ProductOption, CustomerOption } from '@/lib/admin-document-types'
 

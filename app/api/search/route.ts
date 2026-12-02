@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { cookies } from 'next/headers'
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import { ADMIN_COOKIE, verifySession } from '@/lib/admin-auth'
 
 export async function GET(req: NextRequest) {

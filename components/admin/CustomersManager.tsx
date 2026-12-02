@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { createClient } from '@/lib/supabase/client'
+import { createAdminDb as createClient } from '@/lib/supabase/admin-client'
 import { downloadCSV } from '@/lib/csv-export'
 
 const TIER_LABELS: Record<string, string> = { standard: '일반', silver: '실버', gold: '골드', platinum: '플래티넘' }

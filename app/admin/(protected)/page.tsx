@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { cookies } from 'next/headers'
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import { ADMIN_COOKIE } from '@/lib/admin-auth'
 import { pendingCounts } from '@/lib/tds-admin'
 import { DOC_TYPE_LABELS, DOC_TYPE_COLORS, DOC_TYPE_ICONS } from '@/lib/admin-document-types'

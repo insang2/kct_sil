@@ -1,4 +1,4 @@
-import { createClient } from '@/lib/supabase/server'
+import { createClient } from '@/lib/supabase/admin'
 import DealsManager from '@/components/admin/DealsManager'
 
 export default async function DealsPage() {
