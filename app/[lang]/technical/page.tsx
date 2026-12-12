@@ -172,7 +172,6 @@ export default async function TechHub({ params }: { params: Promise<P> }) {
       <div className="container pb-5">
         <div className="tx-notes">
           <div><h3>{ko ? '자료 수치 안내' : 'About the values'}</h3><p>{ko ? '수록된 수치는 대표 특성이며 규격값이 아닙니다. 적용 전 사용 조건에서 직접 시험해 확인해 주십시오.' : 'Values are typical properties, not specifications. Please verify under your own conditions before use.'}</p></div>
-          <div><h3>{ko ? '원문 PDF' : 'Original PDFs'}</h3><p>{ko ? '각 자료 페이지에서 원문 PDF를 내려받을 수 있습니다.' : 'The original PDF is available on each resource page.'}</p></div>
           <div><h3>{ko ? '문의' : 'Inquiries'}</h3><p>{ko ? '한국건설트레이딩 ' : 'Korea Construction Trading '}<a href="mailto:sales@kconstrade.com">sales@kconstrade.com</a> · <a href="tel:+821089390284">010-8939-0284</a></p></div>
         </div>
       </div>

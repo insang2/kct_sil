@@ -62,7 +62,6 @@ export default async function IndustrialHub({ params }: { params: Promise<P> }) 
               <div className="d-flex flex-wrap gap-2">
                 <Link href={`/${lang}/technical/industrial/${IPAGES[0].slug}`} className="btn btn-light rounded-pill px-4 fw-bold">{ko ? '처음부터 보기' : 'Start reading'}</Link>
                 <Link href={`/${lang}/technical/industrial/product-selector`} className="btn btn-outline-light rounded-pill px-4">{ko ? '제품 한눈에 비교' : 'Compare all products'}</Link>
-                <a href={SOURCE_PDF} download className="btn btn-outline-light rounded-pill px-4"><i className="bi bi-file-earmark-pdf me-2" />{ko ? '원문 PDF' : 'Original PDF'}</a>
               </div>
             </div>
             <div className="col-lg-5">

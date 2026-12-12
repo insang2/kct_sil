@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { PAGES, getPage, MANUAL_PDF } from '@/lib/tech-manual'
+import { PAGES, getPage } from '@/lib/tech-manual'
 import TechBlocks, { techCss } from '@/components/tech/TechBlocks'
 import Tx from '@/components/tech/Tx'
 import TechEnhance from '@/components/tech/TechEnhance'
@@ -105,9 +105,6 @@ export default async function TechPageView({ params }: { params: Promise<P> }) {
                   </li>
                 ))}
               </ol>
-              <a href={MANUAL_PDF} download className="btn btn-danger btn-sm rounded-pill px-3">
-                <i className="bi bi-file-earmark-pdf me-1" />{ko ? '원문 PDF 다운로드' : 'Download original PDF'}
-              </a>
             </div>
           </aside>
 

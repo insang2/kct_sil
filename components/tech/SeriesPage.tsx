@@ -73,9 +73,6 @@ export function SeriesHub({ s, lang }: { s: Series; lang: string }) {
               <p style={{ color: '#dbeafe', lineHeight: 1.8, maxWidth: 640 }}>{s.intro[l]}</p>
               <div className="d-flex flex-wrap gap-2">
                 <Link href={`/${lang}/technical/${s.key}/${s.pages[0].slug}`} className="btn btn-light rounded-pill px-4 fw-bold">{ko ? '처음부터 보기' : 'Start reading'}</Link>
-                {(s.pdfs ?? (s.pdf ? [{ href: s.pdf, label: { en: 'Original PDF', ko: '원문 PDF' } }] : [])).map((d) => (
-                  <a key={d.href} href={d.href} download className="btn btn-outline-light rounded-pill px-4"><i className="bi bi-file-earmark-pdf me-2" />{s.pdfs ? d.label[l] : ko ? '원문 PDF' : 'Original PDF'}</a>
-                ))}
               </div>
             </div>
             <div className="col-lg-5">{(() => {
@@ -208,11 +205,6 @@ export function SeriesArticle({ s, lang, slug }: { s: Series; lang: string; slug
                   </li>
                 ))}
               </ol>
-              <div className="d-flex flex-column gap-2 align-items-start">
-                {(s.pdfs ?? (s.pdf ? [{ href: s.pdf, label: { en: 'Original PDF', ko: '원문 PDF' } }] : [])).map((d) => (
-                  <a key={d.href} href={d.href} download className="btn btn-danger btn-sm rounded-pill px-3 text-start"><i className="bi bi-file-earmark-pdf me-1" />{s.pdfs ? d.label[l] : ko ? '원문 PDF' : 'Original PDF'}</a>
-                ))}
-              </div>
             </div>
           </aside>
           <article className="col-lg-9">

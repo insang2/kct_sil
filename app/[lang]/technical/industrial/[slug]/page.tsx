@@ -111,7 +111,6 @@ export default async function IndustrialPage({ params }: { params: Promise<P> })
                   </li>
                 ))}
               </ol>
-              <a href={SOURCE_PDF} download className="btn btn-danger btn-sm rounded-pill px-3"><i className="bi bi-file-earmark-pdf me-1" />{ko ? '원문 PDF' : 'Original PDF'}</a>
             </div>
           </aside>
 
