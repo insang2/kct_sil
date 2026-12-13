@@ -101,56 +101,9 @@ export default async function Home({ params }: { params: Promise<{ lang: Lang }>
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'WebSite',
-        '@id': `https://kconstrade.com/${lang}/#website`,
-        url: `https://kconstrade.com/${lang}`,
-        name: dict.metadata?.title || 'Korea Construction Trading (KCT)',
-        description: dict.metadata?.description || 'Architectural and structural silicone wholesale and export.',
-        publisher: {
-          '@id': 'https://kconstrade.com/#organization',
-        },
-        inLanguage: lang,
-      },
-      {
-        '@type': 'LocalBusiness',
-        '@id': `https://kconstrade.com/${lang}/#localbusiness`,
-        name: isEn
-          ? 'Korea Construction Trading (KCT)'
-          : isJa
-          ? '韓国建設トレーディング (KCT)'
-          : '한국건설트레이딩 (Korea Construction Trading)',
-        image: 'https://kconstrade.com/assets/img/logo/kct_logo.jpeg',
-        url: 'https://kconstrade.com',
-        telephone: '+82-10-8939-0284',
-        email: 'sales@kconstrade.com',
-        address: isEn
-          ? {
-              '@type': 'PostalAddress',
-              streetAddress: '10 Chungmin-ro, 4-A19 Garden Five Tools',
-              addressLocality: 'Songpa-gu',
-              addressRegion: 'Seoul',
-              postalCode: '05840',
-              addressCountry: 'KR',
-            }
-          : {
-              '@type': 'PostalAddress',
-              streetAddress: '충민로 10 4-A19 가든파이브툴',
-              addressLocality: '송파구',
-              addressRegion: '서울특별시',
-              postalCode: '05840',
-              addressCountry: 'KR',
-            },
-        priceRange: '$$',
-        openingHoursSpecification: {
-          '@type': 'OpeningHoursSpecification',
-          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-          opens: '09:00',
-          closes: '18:00',
-        },
-      },
-      {
         '@type': 'FAQPage',
         '@id': `https://kconstrade.com/${lang}/#faq`,
+        about: { '@id': 'https://kconstrade.com/#organization' },
         mainEntity: faqs.map((item) => ({
           '@type': 'Question',
           name: item.q,

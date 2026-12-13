@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import Script from "next/script";
 import "../globals.css";
 import Header from "@/components/Header";
@@ -12,6 +13,7 @@ export async function generateMetadata({
   params: Promise<{ lang: string }> 
 }): Promise<Metadata> {
   const { lang } = await params;
+  if (!locales.includes(lang as any)) notFound();
   const dict = await getDictionary(lang as any);
   const m = dict.metadata;
   const localeMap: Record<string, string> = {
@@ -86,6 +88,9 @@ export async function generateMetadata({
   };
 }
 
+// 로케일이 아닌 첫 경로(/rsl.xml 등)는 페이지 렌더(500) 전에 404 처리
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
@@ -98,6 +103,8 @@ export default async function RootLayout({
   params: Promise<{ lang: string }>;
 }>) {
   const { lang } = await params;
+  // 로케일이 아닌 루트 경로(/rsl.xml 등)는 500이 아니라 404로 응답
+  if (!locales.includes(lang as any)) notFound();
   return (
     <html lang={lang} data-bs-theme="light">
       <head>
@@ -138,7 +145,7 @@ export default async function RootLayout({
                 "telephone": "+82-10-8939-0284",
                 "contactType": "sales",
                 "email": "sales@kconstrade.com",
-                "availableLanguage": ["Korean", "English", "Japanese", "Chinese"]
+                "availableLanguage": ["Korean", "English", "Japanese"]
               },
               "address": {
                 "@type": "PostalAddress",
@@ -149,6 +156,13 @@ export default async function RootLayout({
               },
               "geo": { "@type": "GeoCoordinates", "latitude": 37.478626, "longitude": 127.1192753 },
               "areaServed": ["KR", "AE", "SA", "VN", "JP"],
+              "priceRange": "$$",
+              "openingHoursSpecification": {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:00",
+                "closes": "18:00"
+              },
               "sameAs": [
                 "https://www.linkedin.com/company/kct-korea-construction-trading",
                 "https://www.instagram.com/kct.rading",

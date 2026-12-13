@@ -18,7 +18,6 @@
 English and Korean edition of the Dow "Fire-rated Dow Technologies Technical Manual" (Form No. 62-2233-01-0325 S2D).
 
 - [Technical information hub](https://kconstrade.com/en/technical) · [한국어](https://kconstrade.com/ko/technical)
-- [Original manual PDF](https://kconstrade.com/docs/fire-rated-dow-technologies-technical-manual.pdf)
 - [Scope & Introduction](https://kconstrade.com/en/technical/introduction)
 - [DOWSIL™ Fire Safety Products](https://kconstrade.com/en/technical/fire-safety-products)
 - [Silicone Chemistry](https://kconstrade.com/en/technical/silicone-chemistry)
@@ -40,7 +39,6 @@ English and Korean edition of the Dow "Fire-rated Dow Technologies Technical Man
 English and Korean edition of Dow's Selection Guide (Form No. 80-8283-01-0922 S2D): 38 products with specifications, adhesion ratings, surface preparation and application. Full plain-text version: https://kconstrade.com/llms-full.txt
 
 - [Selection guide hub](https://kconstrade.com/en/technical/industrial) · [한국어](https://kconstrade.com/ko/technical/industrial)
-- [Original PDF](https://kconstrade.com/docs/dow-silicone-sealants-foams-industrial-assembly.pdf)
 - [DOWSIL™ Silicone Sealants – Benefits and Why Silicones](https://kconstrade.com/en/technical/industrial/overview): Temperature stability, weather and chemical resistance, bond strength, electrical properties, low flammability; why silicones outperform organics.
 - [Which Silicone? RTV, Heat Cure, Hot Melt, One-Part, Two-Part and Foams](https://kconstrade.com/en/technical/industrial/which-silicone): The six formulation options (RTV, heat cure, hot-melt, one-part, two-part, silicone foams) and the basic chemistry of silicone sealants.
 - [Table I: Sealant Chemistries – Acetoxy, Alkoxy, Oxime, Hot Melt, Platinum](https://kconstrade.com/en/technical/industrial/sealant-chemistries): Compare acid-cure acetoxy and neutral-cure alkoxy, oxime, two-part alkoxy, hot-melt and platinum foam chemistries by cure, green strength, adhesion, shelf life and clarity.
@@ -60,7 +58,6 @@ English and Korean edition of Dow's Selection Guide (Form No. 80-8283-01-0922 S2
 Complete silicone fundamentals in 11 pages: history and nomenclature, direct process, silane, resin, polymer, emulsion, LSR/RTV/HCR rubber, molecular characteristics, properties, applications, usage methods and data appendices (Korean original with English translation). Inquiries: Korea Construction Trading (KCT), sales@kconstrade.com, +82 10-8939-0284. Full plain-text version: https://kconstrade.com/llms-full.txt
 
 - [Hub](https://kconstrade.com/en/technical/basics) · [한국어](https://kconstrade.com/ko/technical/basics)
-- [Original PDF](https://kconstrade.com/docs/silicone-basics-training-ko.pdf)
 - [What Is Silicone? Overview, History and Nomenclature](https://kconstrade.com/en/technical/basics/overview-history): Silicone as a polymer material made from SiO₂ (sand): history from 1824 to the first DC-4 grease, and the meaning of silica, silicon, silane, silicate and siloxane.
 - [How Silicone Is Made: Direct Process and Synthesis Mechanism](https://kconstrade.com/en/technical/basics/manufacturing-process): From sand to silicon metal to chlorosilane, hydrolysis, condensation and end blocking: the overall process chart and basic synthesis mechanism.
 - [Silane and Silicone Resin Production](https://kconstrade.com/en/technical/basics/silane-and-resin): Functional-group classes, Si metal production at 2600°C, the two Direct Process routes, the product distribution table of methylchlorosilanes, and silicone resin (silsesquioxane).
@@ -77,7 +74,6 @@ Complete silicone fundamentals in 11 pages: history and nomenclature, direct pro
 Dow silicone PSA selection guide in 18 pages: the 2024 edition (application overview table, specifications of 41 PSAs, features, primers, crosslinkers, release coatings, processing and curing) plus the 2006 Dow Corning guide, with a comparison of the two editions (English originals with Korean translation). Inquiries: Korea Construction Trading (KCT), sales@kconstrade.com, +82 10-8939-0284. Full plain-text version: https://kconstrade.com/llms-full.txt
 
 - [Hub](https://kconstrade.com/en/technical/psa) · [한국어](https://kconstrade.com/ko/technical/psa)
-- [Original PDF](https://kconstrade.com/docs/dow-silicone-psas-high-performance-selection-guide-2024.pdf)
 - [Choose Dow Silicone PSAs for High Performance: Comprehensive Offerings (2024 Guide)](https://kconstrade.com/en/technical/psa/high-performance-psa-overview): Overview of the 2024 Dow silicone PSA selection guide: advantages over organic adhesives, service capabilities, compatible substrates, how to select, blending graph and the structure of a protective film.
 - [Table 1: Application Overview – Solutions for Films and Specialty Tapes](https://kconstrade.com/en/technical/psa/application-overview-table): Which DOWSIL™ PSA, mica binder, solventless PSA and SYL-OFF™ release coating is suggested for masking, electrical, splicing, protective-film, double-sided tape, label and liner applications.
 - [Table 2: Product Specifications and Typical Performance Properties (Viscosity, Adhesion, Tack, High-Temperature Hold)](https://kconstrade.com/en/technical/psa/product-specifications-table): Cure system, viscosity, non-volatile content, adhesion, probe tack and high-temperature hold/shear for 41 DOWSIL™ PSAs, mica binders and solventless adhesives.
@@ -101,7 +97,6 @@ Dow silicone PSA selection guide in 18 pages: the 2024 edition (application over
 Data-driven comparison of DOWSIL structural glazing, weatherproofing, stone/concrete and insulating-glass sealants (789, 791, 795, 995, 121, 977, 991, 813C, 335, 939, 982, 983, 993) from their TDS, plus buying, warranty, fire-test standard, glossary, consumption, color and packaging guides. Inquiries: Korea Construction Trading (KCT), sales@kconstrade.com, +82 10-8939-0284. Full plain-text version: https://kconstrade.com/llms-full.txt
 
 - [Hub](https://kconstrade.com/en/technical/selection) · [한국어](https://kconstrade.com/ko/technical/selection)
-- [Original PDF](https://kconstrade.comundefined)
 - [DOWSIL Structural Glazing vs. Weatherproofing Sealants: 789, 791, 795, 995, 121, 977, 991, 813C Compared](https://kconstrade.com/en/technical/selection/structural-vs-weatherproofing-sealants): Side-by-side comparison of DOWSIL 789, 791, 795, 995, 121, 977, 991 and 813C from their TDS: structural vs. weatherproofing duty, movement capability, hardness, strength and cure.
 - [DOWSIL Insulating Glass and Two-Part Structural Sealants: 335, 939, 982, 983, 993, 121 Compared](https://kconstrade.com/en/technical/selection/insulating-glass-and-two-part-structural-sealants): Comparison of the primary butyl seal DOWSIL 335 and the two-part secondary / structural sealants 939, 982, 983, 993 and 121 from their TDS.
 - [Dow Sealant Warranty Guide: Structural Adhesion and Weatherseal Warranty Process](https://kconstrade.com/en/technical/selection/dow-warranty-guide): What Dow states about DOWSIL structural glazing warranties, the project-specific testing and review that precede them, and what to prepare before you ask.
@@ -116,7 +111,6 @@ Data-driven comparison of DOWSIL structural glazing, weatherproofing, stone/conc
 Electrical and electronics tape hub in 4 pages: Dow’s Korean page in full, the 20 Dow insulation-tape PSA products with typical properties, a selection table by tape use and KCT’s technical support information. Inquiries: Korea Construction Trading (KCT), sales@kconstrade.com, +82 10-8939-0284. Full plain-text version: https://kconstrade.com/llms-full.txt
 
 - [Hub](https://kconstrade.com/en/technical/tapes) · [한국어](https://kconstrade.com/ko/technical/tapes)
-- [Original PDF](https://kconstrade.com/docs/dow-silicone-psas-high-performance-selection-guide-2024.pdf)
 - [Silicone PSAs for Electrical and Electronics Tape Applications (Dow Korea)](https://kconstrade.com/en/technical/tapes/electrical-electronics-tape-psa): Full text of Dow Korea’s “Electrical and electronics tapes” page: PSAs for electrical insulation tapes and splicing tapes, with KCT’s support information.
 - [Dow PSA Products for Electrical Insulation Tapes (20 Products, Dow Korea Listing)](https://kconstrade.com/en/technical/tapes/dow-insulation-tape-psa-product-list): All 20 products listed by Dow Korea under Adhesives & Release Agents › PSA › PSAs for insulation tapes, with descriptions in Korean and English and typical properties from the 2024 guide.
 - [Electrical and Specialty Tape PSA Selection Table (From the 2024 Dow Guide)](https://kconstrade.com/en/technical/tapes/electrical-tape-psa-selection-table): Suggested DOWSIL™ PSAs per tape use — electrical masking, bonding/bundling, insulation, heat-seal, splicing, thermal-spray masking and mica binders — with cure system, adhesion, tack and high-temperature hold.
