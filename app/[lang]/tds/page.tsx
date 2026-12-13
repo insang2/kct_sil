@@ -32,7 +32,7 @@ export async function generateMetadata({
 
   const description = ko
     ? 'DOWSIL(다우실) 건축·구조·GMP·토목·복층유리·특수·프라이머 30종의 핵심 물성 3항목 요약과 TDS 다운로드(승인 회원)·이메일 전송 요청 안내.'
-    : 'Dow DOWSIL™ Technical Data Sheets (TDS) for all 30 sealants and primers: product types, three key properties, instant download for approved members and email delivery requests.'
+    : 'Dow DOWSIL™ TDS for all 30 sealants and primers: three key properties, instant download for approved members, and email delivery requests.'
 
   const canonicalLang = lang === 'ja' ? 'en' : lang
 
