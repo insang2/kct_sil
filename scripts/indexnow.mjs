@@ -4,6 +4,8 @@ import { readdirSync } from 'node:fs'
 
 const SITE = (process.env.SITE_URL || 'https://kconstrade.com').replace(/\/$/, '')
 const HOST = new URL(SITE).host
+// Cloudflare가 UA 없는 요청을 403으로 막아 사이트맵 조회가 실패하므로 명시한다
+const HEADERS = { 'User-Agent': 'Mozilla/5.0 (compatible; kct-indexnow)' }
 const ENDPOINTS = [
   'https://api.indexnow.org/indexnow',
   'https://www.bing.com/indexnow',
@@ -19,10 +21,10 @@ if (!KEY) { console.log('[indexnow] 키 파일(public/<hex32>.txt)이 없어 건
 
 try {
   await new Promise((r) => setTimeout(r, 5000)) // 배포 반영 대기
-  const keyRes = await fetch(`${SITE}/${KEY}.txt`)
+  const keyRes = await fetch(`${SITE}/${KEY}.txt`, { headers: HEADERS })
   if (!keyRes.ok || (await keyRes.text()).trim() !== KEY) throw new Error(`키 파일이 아직 공개되지 않았습니다 (${keyRes.status})`)
 
-  const xml = await (await fetch(`${SITE}/sitemap.xml`)).text()
+  const xml = await (await fetch(`${SITE}/sitemap.xml`, { headers: HEADERS })).text()
   const urlList = [...new Set([...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]))].filter((u) => u.startsWith(SITE))
   if (!urlList.length) throw new Error('사이트맵에서 URL을 찾지 못했습니다')
 
