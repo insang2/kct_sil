@@ -5,6 +5,8 @@ import { PRODUCTS, GROUP_LABEL, GROUP_PAGE, type Group } from '@/lib/industrial/
 import { productLd } from '@/lib/industrial/jsonld'
 import { techCss } from '@/components/tech/TechBlocks'
 import Tx from '@/components/tech/Tx'
+import Byline from '@/components/tech/Byline'
+import { SERIES_DATES } from '@/lib/series/dates'
 import { industrialHubMeta } from '@/lib/series/hubs'
 
 type P = { lang: string }
@@ -59,6 +61,7 @@ export default async function IndustrialHub({ params }: { params: Promise<P> }) 
                   ? 'Dow 「Selection Guide」(Form No. 80-8283-01-0922 S2D) 전체를 영문 원문과 한국어 번역으로 수록했습니다. 38개 제품의 사양, 접착 등급, 표면 준비, 프라이머, 시공·경화 방법을 14개 페이지로 정리했습니다.'
                   : 'The complete Dow Selection Guide (Form No. 80-8283-01-0922 S2D) in English with a Korean translation. Specifications for 38 products, adhesion ratings, surface preparation, primers, application and cure, organized into 14 pages.'}
               </p>
+              <Byline l={l} date={SERIES_DATES.industrial} />
               <div className="d-flex flex-wrap gap-2">
                 <Link href={`/${lang}/technical/industrial/${IPAGES[0].slug}`} className="btn btn-light rounded-pill px-4 fw-bold">{ko ? '처음부터 보기' : 'Start reading'}</Link>
                 <Link href={`/${lang}/technical/industrial/product-selector`} className="btn btn-outline-light rounded-pill px-4">{ko ? '제품 한눈에 비교' : 'Compare all products'}</Link>

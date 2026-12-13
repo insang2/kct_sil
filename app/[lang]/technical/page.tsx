@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { PAGES } from '@/lib/tech-manual'
 import { techCss } from '@/components/tech/TechBlocks'
 import Tx from '@/components/tech/Tx'
+import Byline from '@/components/tech/Byline'
+import { SITE_DATES } from '@/lib/series/dates'
 import { IPAGES } from '@/lib/industrial/pages'
 import { SERIES } from '@/lib/series/config'
 import { HUBS, searchIndex, techMainHubMeta } from '@/lib/series/hubs'
@@ -47,6 +49,7 @@ export default async function TechHub({ params }: { params: Promise<P> }) {
                   ? `Dow 실리콘의 내화 매뉴얼, 산업·가전용 선정 가이드, 실리콘 일반 교육, 점착제(PSA) 선택 요령, 전기·전자 테이프용 PSA까지 ${HUBS.length}종 자료를 ${total}개 페이지로 정리했습니다. 영문 원문과 한국어 번역을 함께 수록했으며, 한국건설트레이딩이 기술 지원을 위해 최선을 다합니다.`
                   : `${HUBS.length} Dow silicone resources in ${total} pages: the fire-rated technical manual, the industrial and appliance selection guide, silicone basics training, the PSA selection guide and electrical tape PSAs — English originals with Korean translations. Korea Construction Trading does its best to support you technically.`}
               </p>
+              <Byline l={l} date={SITE_DATES.technicalHub} />
               <div className="d-flex flex-wrap gap-2 mt-4">
                 <a href="mailto:sales@kconstrade.com" className="btn btn-light">{ko ? '자료 문의' : 'Contact us'} →</a>
                 <a href="#tech-q" className="btn btn-outline-light">{ko ? '자료 찾기' : 'Search'}</a>

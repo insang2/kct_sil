@@ -56,7 +56,7 @@ export default async function Footer({ lang = 'ko' }: { lang?: 'ko' | 'en' | 'ja
                   }
                 >
                   <img
-                    src="/assets/img/logo/kct_logo.jpeg"
+                    src="/assets/img/logo/kct_logo-220.webp"
                     alt={
                       lang === 'ko'
                         ? '한국건설트레이딩 (KCT) 로고'

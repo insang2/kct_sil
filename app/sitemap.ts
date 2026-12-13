@@ -85,6 +85,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }))
   );
 
+  // 제품 비교 페이지 (ko/en)
+  const comparePages = KO_EN.map((lang) => ({
+    url: `${baseUrl}/${lang}/products/compare/dowsil-791-vs-795`,
+    lastModified: productsModified,
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+    alternates: {
+      languages: {
+        ko: `${baseUrl}/ko/products/compare/dowsil-791-vs-795`,
+        en: `${baseUrl}/en/products/compare/dowsil-791-vs-795`,
+        'x-default': `${baseUrl}/ko/products/compare/dowsil-791-vs-795`,
+      },
+    },
+  }));
+
   // Technical information (hub + pages, 시리즈·판본별 실제 갱신일 사용)
   const techEntries: { path: string; date: string }[] = [
     { path: 'technical', date: SITE_DATES.technicalHub },
@@ -162,6 +177,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...aboutPages,
     ...productListPages,
     ...productDetailPages,
+    ...comparePages,
     ...technicalPages,
     ...exportPages,
     ...quotePages,

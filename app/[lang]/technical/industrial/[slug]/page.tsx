@@ -8,6 +8,7 @@ import Tx from '@/components/tech/Tx'
 import TechEnhance from '@/components/tech/TechEnhance'
 import RelatedHubs from '@/components/tech/RelatedHubs'
 import { ORG_ENTITY, SERIES_DATES } from '@/lib/series/dates'
+import Byline from '@/components/tech/Byline'
 import { industrialPageMeta } from '@/lib/series/hubs'
 
 type P = { lang: string; slug: string }
@@ -89,6 +90,7 @@ export default async function IndustrialPage({ params }: { params: Promise<P> })
           </div>
           <h1 className="fw-bold mt-1 mb-2" style={{ color: '#fff', fontSize: 'clamp(1.5rem,3.2vw,2.2rem)', lineHeight: 1.3 }}>{page.title[l]}</h1>
           <p className="mb-0" style={{ color: '#ffedd5', maxWidth: 780 }}>{page.summary[l]}</p>
+          <Byline l={l} date={SERIES_DATES.industrial} />
         </div>
       </section>
 

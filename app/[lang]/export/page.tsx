@@ -154,6 +154,36 @@ export default async function ExportPage({ params }: { params: Promise<{ lang: '
     { no: '06', icon: 'bi-translate', title: ep.cond_language ?? 'Language Support', desc: ep.cond_language_desc ?? 'Korean · English · Japanese · Chinese' },
   ];
 
+  const faqs = isEn
+    ? {
+        title: 'Export FAQ',
+        items: [
+          { q: 'Which countries does KCT export to?', a: 'KCT exports DOWSIL architectural and structural silicone sealants to buyers in Japan, Taiwan, Southeast Asia, the UAE and Australia. If your project is in another country, send the destination, products and estimated quantity through the inquiry form and we will confirm whether we can supply it.' },
+          { q: 'What trade terms and export documents are provided?', a: 'Shipments are quoted on FOB or CIF terms. For each export we provide the Commercial Invoice (CI), Packing List (PL), Certificate of Origin (CO), MSDS and TDS. Tell us your destination and preferred term when you inquire, and the quotation will state the conditions that apply.' },
+          { q: 'What are the minimum order quantity and lead time for export?', a: 'The minimum order depends on the product, from 1 box (6 pcs) up to 1 pallet. Lead time is 3–7 business days after the order for items in stock. Final quantities and delivery dates depend on the product and destination, so send your models, estimated quantity and target date through the inquiry form or by email, and we will reply with a quotation within 24 hours.' },
+          { q: 'How do I request an export quotation?', a: 'Use the export inquiry form, email sales@kconstrade.com, message us on WhatsApp, or create a B2B quotation online. Include your target country, required DOWSIL products and estimated quantity. We reply within 24 hours with a quotation that states the trade terms and documents.' },
+        ],
+      }
+    : isJa
+    ? {
+        title: '輸出に関するよくある質問',
+        items: [
+          { q: 'どの国へ輸出していますか？', a: 'KCTは日本、台湾、東南アジア、UAE、豪州のバイヤーへ、DOWSIL™の建築用・構造用シリコーンを輸出しています。その他の国をご希望の場合は、輸出先、製品、予想数量を問い合わせフォームよりお送りください。対応可否を確認してご連絡いたします。' },
+          { q: 'どのような貿易条件と書類に対応していますか？', a: '貿易条件はFOBまたはCIFでお見積りします。輸出ごとに、商業インボイス(CI)、パッキングリスト(PL)、原産地証明書(CO)、MSDS、TDSをご提供します。お問い合わせの際に輸出先とご希望の条件をお知らせいただければ、見積書に適用条件を明記します。' },
+          { q: '輸出の最小発注数量と納期は？', a: '最小発注数量は製品により1箱(6個)から1パレットまでで、納期は在庫品の場合、発注後3〜7営業日です。実際の数量と納期は製品や輸出先によって異なるため、製品名、予想数量、希望納期を問い合わせフォームまたはメールでお知らせいただければ、24時間以内に見積書をご返信します。' },
+          { q: '輸出の見積りはどのように依頼しますか？', a: '輸出問い合わせフォーム、sales@kconstrade.comへのメール、WhatsApp、またはオンラインB2B見積書をご利用ください。輸出先の国、必要なDOWSIL™製品、予想数量をご記入いただければ、24時間以内に貿易条件と書類を明記した見積書をご返信します。' },
+        ],
+      }
+    : {
+        title: '수출 자주 묻는 질문',
+        items: [
+          { q: '어떤 국가로 수출하나요?', a: 'KCT는 일본, 대만, 동남아시아, UAE, 호주의 바이어에게 DOWSIL 건축용·구조용 실리콘 실란트를 수출합니다. 그 외 국가로의 수출을 원하시면 수출 문의 양식에 도착 국가, 필요 제품, 예상 수량을 보내 주세요. 공급 가능 여부를 확인해 안내드립니다.' },
+          { q: '어떤 무역 조건과 서류를 제공하나요?', a: '무역 조건은 FOB 또는 CIF로 견적을 드립니다. 수출 건마다 상업송장(CI), 포장명세서(PL), 원산지증명서(CO), MSDS, TDS를 제공합니다. 문의 시 도착 국가와 희망 조건을 알려주시면 견적서에 적용 조건을 명시해 드립니다.' },
+          { q: '수출 최소 주문 수량과 납기는 어떻게 되나요?', a: '최소 주문 수량은 제품에 따라 1박스(6개)부터 1팔레트까지이며, 납기는 재고 기준 발주 후 3~7 영업일입니다. 실제 수량과 납기는 제품과 도착 국가에 따라 달라질 수 있으니 제품 모델, 예상 수량, 희망 납기를 수출 문의 양식이나 이메일로 보내 주시면 24시간 내 견적서로 회신드립니다.' },
+          { q: '수출 견적은 어떻게 요청하나요?', a: '수출 문의 양식, sales@kconstrade.com 이메일, WhatsApp, 온라인 B2B 견적서 중 편한 방법으로 요청하세요. 도착 국가, 필요한 DOWSIL 제품, 예상 수량을 적어 주시면 24시간 내 무역 조건과 서류를 명시한 견적서로 회신드립니다.' },
+        ],
+      };
+
   const exportSchema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -187,7 +217,7 @@ export default async function ExportPage({ params }: { params: Promise<{ lang: '
       {/* Dark Hero */}
       <section
         className="tx-hero tx-big"
-        style={{ background: 'linear-gradient(180deg,rgba(12,13,15,.72),rgba(12,13,15,.94)), url(/assets/img/backgrounds/hero_construction.png) center/cover' }}
+        style={{ background: 'linear-gradient(180deg,rgba(12,13,15,.72),rgba(12,13,15,.94)), url(/assets/img/backgrounds/hero_construction.webp) center/cover' }}
       >
         <div className="container">
           <nav aria-label="breadcrumb" className="mb-3">
@@ -272,6 +302,21 @@ export default async function ExportPage({ params }: { params: Promise<{ lang: '
                 </div>
                 <h3>{item.name}</h3>
                 <p>{item.desc}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* Export FAQ: plain HTML only, no FAQPage JSON-LD */}
+        <section className="tx-cat" aria-labelledby="h-export-faq">
+          <div className="tx-cat-no">FAQ</div>
+          <h2 id="h-export-faq" className="tx-sec-h">{faqs.title}</h2>
+
+          <div className="tx-grid" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))' }}>
+            {faqs.items.map((item, i) => (
+              <div key={i}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
               </div>
             ))}
           </div>

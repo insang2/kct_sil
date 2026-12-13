@@ -254,7 +254,7 @@ export default async function HtmlSitemapPage({
                               </a>
                             ) : (
                               <Link
-                                href={`/${lang}/tds?product=${p.slug}`}
+                                href={`/${lang}/tds`}
                                 className="small text-decoration-none text-nowrap"
                                 style={{ color: '#1558D6', fontSize: '0.78rem' }}
                               >

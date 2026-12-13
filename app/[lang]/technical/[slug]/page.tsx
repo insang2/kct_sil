@@ -7,6 +7,7 @@ import Tx from '@/components/tech/Tx'
 import TechEnhance from '@/components/tech/TechEnhance'
 import RelatedHubs from '@/components/tech/RelatedHubs'
 import { ORG_ENTITY, SERIES_DATES } from '@/lib/series/dates'
+import Byline from '@/components/tech/Byline'
 import { firePageMeta } from '@/lib/series/hubs'
 
 type P = { lang: string; slug: string }
@@ -82,6 +83,7 @@ export default async function TechPageView({ params }: { params: Promise<P> }) {
           </div>
           <h1 className="fw-bold mt-1 mb-2" style={{ color: '#fff', fontSize: 'clamp(1.6rem,3.5vw,2.4rem)' }}>{page.title[l]}</h1>
           <p className="mb-0" style={{ color: '#e2e8f0', maxWidth: 760 }}>{page.summary[l]}</p>
+          <Byline l={l} date={SERIES_DATES.fire} />
         </div>
       </section>
 

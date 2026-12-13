@@ -147,7 +147,7 @@ export default async function ProductsPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
 
-      <section className="tx-hero tx-big" style={{ background: 'linear-gradient(180deg,rgba(12,13,15,.72),rgba(12,13,15,.94)), url(/assets/img/backgrounds/hero_construction.png) center/cover' }}>
+      <section className="tx-hero tx-big" style={{ background: 'linear-gradient(180deg,rgba(12,13,15,.72),rgba(12,13,15,.94)), url(/assets/img/backgrounds/hero_construction.webp) center/cover' }}>
         <div className="container">
           <nav aria-label="breadcrumb" className="mb-3">
             <Link href={`/${lang}`}>{d.navigation.home}</Link><span> / </span><span style={{ color: '#EDEDED' }}>{d.navigation.products}</span>

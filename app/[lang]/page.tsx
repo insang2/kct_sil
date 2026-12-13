@@ -145,7 +145,9 @@ export default async function Home({ params }: { params: Promise<{ lang: Lang }>
       <section className="th-hero" aria-labelledby="home-hero-heading">
         <div className="th-hero-media" aria-hidden="true">
           <img
-            src="/assets/img/backgrounds/hero_construction.png"
+            src="/assets/img/backgrounds/hero_construction.webp"
+            srcSet="/assets/img/backgrounds/hero_construction-640.webp 640w, /assets/img/backgrounds/hero_construction.webp 1024w"
+            sizes="100vw"
             alt=""
             width={1024}
             height={1024}

@@ -6,6 +6,7 @@ import type { Series } from '@/lib/series/config'
 import TechEnhance from '@/components/tech/TechEnhance'
 import RelatedHubs from '@/components/tech/RelatedHubs'
 import { ORG_ENTITY, seriesPageDate } from '@/lib/series/dates'
+import Byline from '@/components/tech/Byline'
 
 const BASE = 'https://kconstrade.com'
 const brand = (l: 'ko' | 'en') => (l === 'ko' ? '한국건설트레이딩 (KCT)' : 'Korea Construction Trading (KCT)')
@@ -71,6 +72,7 @@ export function SeriesHub({ s, lang }: { s: Series; lang: string }) {
               <span className="badge rounded-pill px-3 py-2 mb-3" style={{ background: 'rgba(255,255,255,.15)', letterSpacing: '.08em' }}>{s.badge}</span>
               <h1 className="fw-bold mb-3" style={{ color: '#fff', fontSize: 'clamp(1.7rem,3.6vw,2.6rem)', lineHeight: 1.25 }}>{s.hubTitle[l]}</h1>
               <p style={{ color: '#dbeafe', lineHeight: 1.8, maxWidth: 640 }}>{s.intro[l]}</p>
+              <Byline l={l} date={seriesPageDate(s.key)} />
               <div className="d-flex flex-wrap gap-2">
                 <Link href={`/${lang}/technical/${s.key}/${s.pages[0].slug}`} className="btn btn-light rounded-pill px-4 fw-bold">{ko ? '처음부터 보기' : 'Start reading'}</Link>
               </div>
@@ -184,6 +186,7 @@ export function SeriesArticle({ s, lang, slug }: { s: Series; lang: string; slug
           </div>
           <h1 className="fw-bold mt-1 mb-2" style={{ color: '#fff', fontSize: 'clamp(1.5rem,3.2vw,2.2rem)', lineHeight: 1.3 }}>{page.title[l]}</h1>
           <p className="mb-0" style={{ color: '#dbeafe', maxWidth: 780 }}>{page.summary[l]}</p>
+          <Byline l={l} date={seriesPageDate(s.key, page.doc)} />
         </div>
       </section>
       <div className="container py-5">

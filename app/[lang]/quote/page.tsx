@@ -148,7 +148,7 @@ export default async function QuotePage({
       {/* Dark Hero */}
       <section
         className="tx-hero"
-        style={{ background: 'linear-gradient(180deg,rgba(12,13,15,.74),rgba(12,13,15,.95)), url(/assets/img/backgrounds/hero_construction.png) center/cover' }}
+        style={{ background: 'linear-gradient(180deg,rgba(12,13,15,.74),rgba(12,13,15,.95)), url(/assets/img/backgrounds/hero_construction.webp) center/cover' }}
       >
         <div className="container">
           <nav aria-label="breadcrumb" className="mb-3">

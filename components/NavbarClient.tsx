@@ -269,7 +269,7 @@ export default function NavbarClient({ lang, navLabels, userLabels }: NavbarClie
           onClick={closeAll}
         >
           <img
-            src="/assets/img/logo/kct_logo.jpeg"
+            src="/assets/img/logo/kct_logo-220.webp"
             alt=""
             width={1380}
             height={752}
